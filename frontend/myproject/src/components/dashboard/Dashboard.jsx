@@ -4,7 +4,7 @@ export default function Dashboard({ onLogout }) {
 
   return (
     <div>
-      <h1>Bem-vindo ao Dashboard 🚀</h1>
+      <h1 style={{ color: "black" }}>Bem-vindo ao Dashboard 🚀</h1>
       <button onClick={onLogout}>Sair</button>
     </div>
   );
